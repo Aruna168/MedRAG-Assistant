@@ -89,5 +89,7 @@ Response shape:
 - `scripts/start_frontend.sh`: Start Vite dev server on port 5173
 - `scripts/expose_ngrok.sh`: Start ngrok and print the public URL
 - `scripts/run_ollama.sh`: Run Ollama with `mistral`
+<img width="1912" height="723" alt="Screenshot 2026-02-22 140301" src="https://github.com/user-attachments/assets/61477e68-1dc1-425f-b9e4-8d1841375a7e" />
 
+<img width="1195" height="876" alt="image" src="https://github.com/user-attachments/assets/b6d7b6da-ed4c-464d-837b-e223b7615ef6" />
 
